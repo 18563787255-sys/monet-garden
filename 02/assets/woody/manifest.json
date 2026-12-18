@@ -1,0 +1,166 @@
+{
+  "models": {
+    "spring": {
+      "file": "spring.glb",
+      "sourceFile": "春.obj",
+      "sourceSHA256": "d59c2814f5e8d89bc51c9fcfd728863faa0b79c48a914ab62552215adbad7cfb",
+      "converterVersion": 1,
+      "units": "metres",
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "triangles": 9892,
+      "vertices": 5982,
+      "ignoredOBJLines": 13806,
+      "bounds": {
+        "min": [
+          -3.6821861267089844,
+          0,
+          -3.0177066326141357
+        ],
+        "max": [
+          4.222533226013184,
+          10.59353256225586,
+          3.7357468605041504
+        ]
+      }
+    },
+    "summer": {
+      "file": "summer.glb",
+      "sourceFile": "夏.obj",
+      "sourceSHA256": "856fe2630fd0627833f58b414ec62734ee3e9f3767f4a7478c8a38cb353d9cce",
+      "converterVersion": 1,
+      "units": "metres",
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "triangles": 10568,
+      "vertices": 7334,
+      "ignoredOBJLines": 13806,
+      "bounds": {
+        "min": [
+          -3.8580996990203857,
+          0,
+          -3.1710381507873535
+        ],
+        "max": [
+          4.379471302032471,
+          10.588349342346191,
+          3.8198161125183105
+        ]
+      }
+    },
+    "autumn": {
+      "file": "autumn.glb",
+      "sourceFile": "秋.obj",
+      "sourceSHA256": "c3f1a61be5f5548a1aa89b03c31ab83bef11b2f4a77eb4bca143dd397f9dd4e7",
+      "converterVersion": 1,
+      "units": "metres",
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "triangles": 10228,
+      "vertices": 6654,
+      "ignoredOBJLines": 13806,
+      "bounds": {
+        "min": [
+          -3.6821861267089844,
+          0,
+          -3.022613763809204
+        ],
+        "max": [
+          4.222533226013184,
+          10.59353256225586,
+          3.7357468605041504
+        ]
+      }
+    },
+    "winter": {
+      "file": "winter.glb",
+      "sourceFile": "冬.obj",
+      "sourceSHA256": "d542cfc744d5cb3340d1431f3efbf3ce66f62657a289035683803c3afecbb0f6",
+      "converterVersion": 1,
+      "units": "metres",
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "triangles": 9204,
+      "vertices": 4606,
+      "ignoredOBJLines": 13806,
+      "bounds": {
+        "min": [
+          -2.5176303386688232,
+          0,
+          -1.938216209411621
+        ],
+        "max": [
+          3.168095350265503,
+          9.459324836730957,
+          2.5601065158843994
+        ]
+      }
+    },
+    "poplar": {
+      "file": "poplar.glb",
+      "sourceFile": "白杨.obj",
+      "sourceSHA256": "e4e13a9d21295776f2025b9cc996a46c9075859eb83abdf897c3dec517b0be8d",
+      "converterVersion": 1,
+      "units": "metres",
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "triangles": 9844,
+      "vertices": 7614,
+      "ignoredOBJLines": 12078,
+      "bounds": {
+        "min": [
+          -3.4754483699798584,
+          0,
+          -3.1141910552978516
+        ],
+        "max": [
+          4.3172197341918945,
+          9.849586486816406,
+          3.83056640625
+        ]
+      }
+    },
+    "shrub": {
+      "file": "shrub.glb",
+      "sourceFile": "灌木.obj",
+      "sourceSHA256": "af0018ca8d4ed1b06273108896a4c39eccf28abf420c0cb2b3e2f3c1eac94742",
+      "converterVersion": 1,
+      "units": "metres",
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "triangles": 4038,
+      "vertices": 2914,
+      "ignoredOBJLines": 5166,
+      "bounds": {
+        "min": [
+          -3.7921860218048096,
+          -2.0303709506988525,
+          -3.264899253845215
+        ],
+        "max": [
+          4.168752670288086,
+          5.032804012298584,
+          3.627187490463257
+        ]
+      }
+    }
+  }
+}
