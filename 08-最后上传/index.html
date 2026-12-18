@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#24352b" />
+    <meta name="description" content="走进莫奈的花园：一段关于阳光、微风与相遇的可交互数字人文体验。" />
+    <title>走进莫奈的花园</title>
+    <link rel="preload" as="image" href="./assets/opening/house.webp" fetchpriority="high" />
+    <link rel="preload" as="font" type="font/ttf" href="./assets/opening/cormorant-garamond-light.ttf" crossorigin />
+    <script type="module" crossorigin src="./assets/index-D6ekclHi.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-BiC4CbfN.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CFDrOEEH.css">
+  </head>
+  <body class="opening-active">
+    <section id="garden-opening" aria-label="花拱与住宅开场" data-phase="preparing">
+      <div class="opening-scene" aria-hidden="true">
+        <img id="opening-house" class="opening-house" src="./assets/opening/house.webp" alt="" fetchpriority="high" />
+        <img id="opening-flowers-left" class="opening-flowers opening-flowers-left" src="./assets/opening/flowers-left.webp" alt="" />
+        <img id="opening-flowers-right" class="opening-flowers opening-flowers-right" src="./assets/opening/flowers-right.webp" alt="" />
+        <div class="opening-shade"></div>
+      </div>
+      <h1 id="opening-title" lang="en">Monet's Garden</h1>
+      <div id="opening-black" aria-hidden="true"></div>
+      <p id="opening-error" role="alert" hidden>花园暂未准备好，请刷新重试。</p>
+      <button id="opening-skip" aria-label="跳过开场，进入花园">跳过</button>
+    </section>
+    <main id="garden" aria-label="可交互的莫奈花园" inert aria-hidden="true">
+      <canvas id="world" aria-label="微缩艺术沙盘：旋转、平移与缩放，点击景物看原画" tabindex="0"></canvas>
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <header class="masthead">
+        <span class="brand-mark" aria-hidden="true">m.</span>
+        <div><p class="eyebrow">AN AFTERNOON WITH MONET</p><h1>走进莫奈的花园</h1></div>
+        <span class="chapter">中央水园 <i></i> 四象限花园</span>
+      </header><footer class="bottom-bar">
+        <div class="location"><span class="location-dot"></span><span id="location-name">花园入口</span><span class="location-divider"></span><small>夏日 · 午后</small></div>
+        <div class="controls">
+          <button id="sound" title="开启花园环境声" aria-label="开启花园环境声" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Zm4 4a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"/></svg><span>声音关闭</span></button>
+          <button id="help" class="round-button" aria-label="操作说明">?</button>
+        </div>
+      </footer>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      <section id="help-panel" class="help-panel" aria-label="操作说明" hidden><button id="help-close" aria-label="关闭说明">×</button><h2>微缩艺术沙盘</h2><p>左键旋转，右键平移，滚轮缩放。点击地标看原画。</p></section>
+    </main>
+    <div id="art-backdrop" class="art-backdrop" hidden></div>
+    <aside id="art-panel" class="art-panel" role="dialog" aria-modal="true" aria-labelledby="art-title" hidden>
+      <div class="art-top"><span class="eyebrow">从花园，回到画中</span><button id="art-close" class="icon-close" aria-label="关闭原画，回到花园">×</button></div>
+      <div id="art-viewport" class="art-viewport"><img id="original-painting" alt="莫奈《撑阳伞的女人——莫奈夫人和她的儿子》，完整馆藏原画" draggable="false" /><span class="art-image-hint">滚轮 / 双指缩放 · 拖动看细节</span></div>
+      <div class="zoom-controls"><button id="zoom-out" aria-label="缩小原画">−</button><button id="zoom-reset" aria-label="完整显示原画">完整画面</button><button id="zoom-in" aria-label="放大原画">＋</button></div>
+      <div class="art-copy"><p class="eyebrow">CLAUDE MONET · 1875</p><h2 id="art-title">撑阳伞的女人</h2><p class="art-subtitle">——莫奈夫人和她的儿子</p><p class="english-title">Woman with a Parasol - Madame Monet and Her Son</p><dl><div><dt>作者</dt><dd>克洛德·莫奈 Claude Monet</dd></div><div><dt>馆藏</dt><dd>美国国家美术馆 · 华盛顿</dd></div><div><dt>媒材</dt><dd>布面油画 · 1875 年</dd></div></dl><blockquote>看看面纱和裙摆，<br />你能从哪几笔看出风向？</blockquote><a href="https://www.nga.gov/artworks/61379-woman-parasol-madame-monet-and-her-son" target="_blank" rel="noopener noreferrer">前往美国国家美术馆馆藏页 <span>↗</span></a><p class="credit">馆藏原图 · Public Domain · Collection of Mr. and Mrs. Paul Mellon<br />挥手情节为本项目的艺术演绎</p></div>
+    </aside>
+    <div id="loading" class="loading"><span class="loading-mark">m.</span><p>让阳光照进花园</p><span class="loading-track"><i></i></span><small id="load-status">正在准备这场相遇</small></div>
+  </body>
+</html>
